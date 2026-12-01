@@ -18,6 +18,17 @@ I co-organised this fortnightly reading group with [Paul Lezeau](https://sites.g
     <h3>2026</h3>
     <ul class="talk-items">
       <li class="talk-item">
+        <p><strong>Research in AI Safety</strong></p>
+        <p class="card-meta">PhD Espresso, Imperial College London, November 2026</p>
+        <p>
+          An overview of how AI capabilities have evolved, how researchers classify AI risks,
+          and what technical approaches they use to mitigate them.
+        </p>
+        <p class="link-row">
+          <a href="{{ '/assets/talks/AI_Safety_Talk_November_2026.pptx' | relative_url }}" target="_blank" rel="noopener">Slides</a>
+        </p>
+      </li>
+      <li class="talk-item">
         <p><strong>An Introduction to Mechanistic Interpretability</strong></p>
         <p class="card-meta">Imperial LLM and RL seminar, Imperial College London, June 2026</p>
         <p>
