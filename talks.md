@@ -29,6 +29,18 @@ I co-organised this fortnightly reading group with [Paul Lezeau](https://sites.g
         </p>
       </li>
       <li class="talk-item">
+        <p><strong>An SLT perspective on grokking</strong></p>
+        <p class="card-meta">Singular Learning Theory Days, Dresden, 26 October 2026</p>
+        <p>
+          A lightning talk on using the local learning coefficient to study the transition
+          from memorisation to generalisation in a modular addition task.
+          Joint work with Ben Cullen, Jiayi Li and Riya Danait.
+        </p>
+        <p class="link-row">
+          <a href="{{ '/assets/talks/SLT_Grokking_Dresden_2026.pdf' | relative_url }}" target="_blank" rel="noopener">Slides</a>
+        </p>
+      </li>
+      <li class="talk-item">
         <p><strong>An Introduction to Mechanistic Interpretability</strong></p>
         <p class="card-meta">Imperial LLM and RL seminar, Imperial College London, June 2026</p>
         <p>
